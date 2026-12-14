@@ -2,9 +2,19 @@
 
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg) ![Python](https://img.shields.io/badge/Python-3.7+-blue.svg) ![Release](https://img.shields.io/github/v/release/ana464646/vibesec_hacking)
 
+**Languages:** 日本語 | [English](README.en.md)
+
 > Educational tool that brute-forces a Flask-Login SECRET_KEY and forges session cookies. For authorized / lab environments only.
 
 指定したWEBサーバーに対してセッションハイジャックを実行し、SECRET_KEYを辞書攻撃で見つけるPythonツールです。
+
+## 使用例（ヘルプ表示）
+
+```bash
+python 001session_hijack.py --help
+```
+
+![使用例](docs/usage.png)
 
 ## 注意事項
 
